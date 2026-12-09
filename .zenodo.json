@@ -1,0 +1,11 @@
+{
+  "title": "CLARITY — Uncertainty Calibrated Credit Risk Scoring with Missing Data Robustness and Human Review Prioritization",
+  "description": "Reproducibility package for the CLARITY master's thesis. It contains the source and executed notebooks, data provenance, environment requirements and verified results for seven research questions on credit-risk ranking, probability calibration, missing-data robustness and simulated review prioritization. The canonical Kaggle execution is 20261209t202423z-23b3cd90.",
+  "creators": [{"name": "Sangani, Parth"}],
+  "version": "1.0.0",
+  "license": "mit",
+  "upload_type": "software",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": ["credit-risk scoring", "missing data", "probability calibration", "review prioritization", "reproducibility"]
+}

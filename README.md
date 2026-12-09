@@ -1,55 +1,44 @@
 # CLARITY
 
-**Uncertainty Calibrated Credit Risk Scoring with Missing Data Robustness and Human Review Prioritization**
+CLARITY is the reproducibility package for the master's thesis *Uncertainty Calibrated Credit Risk Scoring with Missing Data Robustness and Human Review Prioritization*, by Parth Sangani.
 
-Master’s thesis research, Idea 6.3 — Parth Sangani, University of Europe for Applied Sciences. Supervisor: Prof. Raja Hashim Ali.
+The experiments compare logistic regression and random forest on HMEQ. The seven research questions cover baseline performance, missing indicators, sigmoid calibration, missing-data stress, reliability across missingness groups, review prioritization at a fixed budget, and the trade-off between review workload, residual error and computation.
 
-**Status:** Phase 4, iteration 2 (release candidate); successful Kaggle `CLARITY_Final`, version 1. This is a private staged research artifact, not a deployed lending system, published article or public release. The planned release tag is `v1.0.0`; repository URL, release date and DOI are pending.
+The canonical Kaggle execution is **`20261209t202423z-23b3cd90`**. The clean and executed notebooks have the same executable source. The main analysis uses seed 42. Four additional splits assess sensitivity to splitting, and 1,000 paired test-set bootstrap resamples quantify uncertainty conditional on the fitted models.
 
-## Research design
+| Repository path | Contents |
+| --- | --- |
+| [notebooks/CLARITY_Thesis_Kaggle.ipynb](notebooks/CLARITY_Thesis_Kaggle.ipynb) | Clean, rerunnable version |
+| [notebooks/CLARITY_Thesis_Kaggle_executed.ipynb](notebooks/CLARITY_Thesis_Kaggle_executed.ipynb) | Original, matching Kaggle execution with displayed figures and tables |
+| [results/CLARITY_Phase3/figures](results/CLARITY_Phase3/figures) | All 14 figure PDFs |
+| [results/CLARITY_Phase3/tables](results/CLARITY_Phase3/tables) | All 14 CSV tables |
+| [results/CLARITY_Phase3/audit](results/CLARITY_Phase3/audit) | Metrics, predictions, partitions, masks, review queues, timing replicates and validation |
+| [results/CLARITY_Phase3/checkpoints](results/CLARITY_Phase3/checkpoints) | Input ARFF and run metadata |
+| [results/CLARITY_Phase3/release_manifest.json](results/CLARITY_Phase3/release_manifest.json) | Unmodified Kaggle manifest, including hashes for the complete original ZIP |
+| [requirements.txt](requirements.txt) | Package versions used for the Kaggle execution |
+| [REPRODUCIBILITY.md](REPRODUCIBILITY.md) | Run and verification instructions |
+| [RELEASE.md](RELEASE.md) | GitHub and Zenodo release checklist |
 
-CLARITY evaluates logistic regression (LR) and random forest (RF), with and without missingness indicators, before and after sigmoid probability calibration. A constant baseline provides context. HMEQ contains 5,960 historical granted-loan records, 12 inputs and a binary BAD target (1,189 positive, 4,771 negative). The five stratified 60/20/20 training/calibration/test splits use seeds 42, 7, 21, 84 and 123; seed 42 is primary. Preprocessing and three-fold Brier-based tuning are confined to training data; sigmoid calibration uses a separate calibration set. Controlled additional missingness, missingness subgroups and simulated error-review queues are evaluated on held-out data.
+## Verify the archived results
 
-| Question | Outputs |
-|---|---|
-| RQ1 — Model comparison | Tables 01–02; Figures 01–02 |
-| RQ2 — Missingness indicators | Tables 03–04; Figures 03–04 |
-| RQ3 — Sigmoid calibration | Tables 05–06; Figures 05–06 |
-| RQ4 — Additional missingness and DEBTINC outage | Tables 07–08; Figures 07–08 |
-| RQ5 — Missingness subgroup reliability | Tables 09–10; Figures 09–10 |
-| RQ6 — Error capture at a fixed review budget | Tables 11–12; Figures 11–12 |
-| RQ7 — Workload, remaining errors and computing cost | Tables 13–14; Figures 13–14 |
+From the repository root, run the standard-library verifier with Python 3.11 or later.
 
-Four supplementary tables report exploratory Phase 4 diagnostics. They were motivated by earlier results and are not independent confirmatory evidence.
+```sh
+python scripts/verify_release.py
+```
 
-## Selected findings
+It verifies the committed payload against the original Kaggle manifest and matches the notebook source, run identity, and displayed figure count. The separately supplied original Kaggle ZIP contains the resumable checkpoints and serialized models. Verify it by passing its path.
 
-Primary seed 42, from the archived [generated summary](results/RESULTS_SUMMARY.md): plain RF ROC-AUC 0.9358 versus plain LR 0.7706; adding missingness indicators to LR improved AUC by 0.1285 and reduced Brier score by 0.0386. Calibration effects were mixed. Under 30% added random masking, raw LR with indicators lost 0.1913 AUC on average across three masks, illustrating vulnerability to changed missingness. The borderline rule for raw LR with indicators captured 36.8% of classification errors using a 10% review budget (random selection approximately 10%). This is a retrospective prioritization metric, not an observed human correction rate.
+```sh
+python scripts/verify_release.py --archive ../release-assets/CLARITY_Thesis_Results_20261209t202423z-23b3cd90.zip
+```
 
-## Repository contents
+## Run the experiment
 
-- `clarity-final.ipynb` — original executed notebook, including outputs; preserved unchanged.
-- `requirements.txt` — exact direct numerical-library versions recorded by the experiment.
-- `requirements-notebook.txt` — additional Jupyter execution dependencies, not part of the recorded environment lock.
-- `REPRODUCIBILITY.md` — Kaggle and Linux/WSL instructions, input verification, outputs and checkpoint safety.
-- `DATA.md` — dataset identifier, checksum, data access and redistribution status.
-- `CITATION.cff` — provisional software citation metadata; DOI to be added after archiving.
-- `PUBLICATION_REVIEW.md` — dataset rights, privacy screening and remaining public-release gates.
-- `LICENSE_STATUS.md` — code licensing decision pending rights-holder approval.
-- `results/` — 14 PDF figures, 14 main CSV tables, four supplementary CSV tables, selected audit records and generated summary.
-- `scripts/` — optional download and checksum verification helpers; not used in the original experiments.
-- `SHA256SUMS.txt` — SHA-256 manifest of the staged repository, excluding the manifest itself.
+Import the clean notebook into Kaggle, select CPU, and run all cells in order. You can use the bundled ARFF as an attached input. See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for the environment and checkpoint settings. A new execution gets its own ID. Figure 14 and Table 14 describe the host that ran that execution.
 
-The full original results ZIP, raw data, individual predictions, trained models, full split evidence and university documents are kept outside the proposed repository. The curated results come from the interactive run; the executed notebook is from the subsequent successful saved version. The generated numerical summaries match, but runtime measurements are run-specific and the saved-version ZIP has not been separately byte-compared.
+## Citation and scope
 
-## Quick start
+The citation metadata is in [CITATION.cff](CITATION.cff) and [.zenodo.json](.zenodo.json). The versioned DOI will be assigned when the release is archived. See [LICENSE](LICENSE) and [DATA_LICENSE.md](DATA_LICENSE.md) for software and dataset terms.
 
-Use Kaggle with CPU execution and the original HMEQ ARFF attached, or follow [the reproduction guide](REPRODUCIBILITY.md) for a Linux environment. The notebook verifies the input SHA-256 and writes generated results into a dedicated `CLARITY_results/` directory plus `CLARITY_results.zip`. Do not run untrusted pickle files or reuse unrelated checkpoints.
-
-## Limitations and responsible use
-
-The study uses one historical dataset of granted loans, with unknown natural missingness mechanisms and no feature-availability timestamps. Predictive associations do not establish causal relationships or guarantee that features would be available before a lending decision. No prospective validation, protected-group fairness evaluation or actual reviewer study was conducted. The experiments use a simulated decision threshold rather than a real underwriting policy. Results should not be used to approve or deny credit.
-
-## Citation and licensing
-
-See [CITATION.cff](CITATION.cff) for the provisional software citation. The versioned DOI and repository URL will be added when available. Credit the HMEQ source separately (see [DATA.md](DATA.md)). No open-source license is granted by this staging package; see [LICENSE_STATUS.md](LICENSE_STATUS.md). See [PUBLICATION_REVIEW.md](PUBLICATION_REVIEW.md) for Step 34 findings. Private staging only; public release and DOI are pending approval.
+This repository contains the verified master's thesis experiment. The additional journal experiments are maintained separately.

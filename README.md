@@ -1,5 +1,7 @@
 # CLARITY
 
+[![DOI](https://zenodo.org/badge/github/1489268163.svg)](https://doi.org/10.5281/zenodo.25025810)
+
 CLARITY is the reproducibility package for the master's thesis *Uncertainty Calibrated Credit Risk Scoring with Missing Data Robustness and Human Review Prioritization*, by Parth Sangani.
 
 The experiments compare logistic regression and random forest on HMEQ. The seven research questions cover baseline performance, missing indicators, sigmoid calibration, missing-data stress, reliability across missingness groups, review prioritization at a fixed budget, and the trade-off between review workload, residual error and computation.

@@ -1,0 +1,24 @@
+{
+  "duplicate_candidate_rows": [],
+  "excluded_verified_duplicate_rows": [],
+  "missing_predictor_cells": {
+    "CLAGE": 308,
+    "CLNO": 222,
+    "DEBTINC": 1267,
+    "DELINQ": 580,
+    "DEROG": 708,
+    "JOB": 279,
+    "LOAN": 0,
+    "MORTDUE": 518,
+    "NINQ": 510,
+    "REASON": 252,
+    "VALUE": 112,
+    "YOJ": 515
+  },
+  "predictors": 12,
+  "source_bad": 1189,
+  "source_missing_target": 0,
+  "source_rows": 5960,
+  "usable_bad": 1189,
+  "usable_rows": 5960
+}

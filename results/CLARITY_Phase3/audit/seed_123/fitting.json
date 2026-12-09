@@ -1,0 +1,242 @@
+{
+  "LR-A": {
+    "calibration_s": 0.04189341599999352,
+    "cv": [
+      {
+        "fold_scores": [
+          0.12041354298357111,
+          0.11643929012862586,
+          0.12521437929101145
+        ],
+        "mean_brier": 0.12068907080106946,
+        "params": {
+          "model__C": 0.1
+        }
+      },
+      {
+        "fold_scores": [
+          0.12013426061707198,
+          0.11658963198364795,
+          0.12501487341869785
+        ],
+        "mean_brier": 0.12057958867313927,
+        "params": {
+          "model__C": 1
+        }
+      },
+      {
+        "fold_scores": [
+          0.12012903016056915,
+          0.1167261201554174,
+          0.12502512352717327
+        ],
+        "mean_brier": 0.12062675794771993,
+        "params": {
+          "model__C": 10
+        }
+      }
+    ],
+    "fit_machine": {
+      "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "logical_cpus": 4,
+      "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+      "python": "3.13.18",
+      "ram_gib": 31.35,
+      "site": "kaggle",
+      "threads": 1
+    },
+    "settings": {
+      "model__C": 1
+    },
+    "training_s": 0.02398959200002082,
+    "tuning_s": 0.3074163070000395
+  },
+  "LR-B": {
+    "calibration_s": 0.046909262999975,
+    "cv": [
+      {
+        "fold_scores": [
+          0.08211620819785027,
+          0.086143282572451,
+          0.08791635237334981
+        ],
+        "mean_brier": 0.08539194771455037,
+        "params": {
+          "model__C": 0.1
+        }
+      },
+      {
+        "fold_scores": [
+          0.07694467453419279,
+          0.0833332034594507,
+          0.08543604831355822
+        ],
+        "mean_brier": 0.08190464210240057,
+        "params": {
+          "model__C": 1
+        }
+      },
+      {
+        "fold_scores": [
+          0.0755595886949264,
+          0.0833609120285593,
+          0.08544615994442709
+        ],
+        "mean_brier": 0.08145555355597094,
+        "params": {
+          "model__C": 10
+        }
+      }
+    ],
+    "fit_machine": {
+      "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "logical_cpus": 4,
+      "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+      "python": "3.13.18",
+      "ram_gib": 31.35,
+      "site": "kaggle",
+      "threads": 1
+    },
+    "settings": {
+      "model__C": 10
+    },
+    "training_s": 0.038343469000096775,
+    "tuning_s": 0.4217789859999357
+  },
+  "RF-A": {
+    "calibration_s": 0.15550236499996117,
+    "cv": [
+      {
+        "fold_scores": [
+          0.10203361178934246,
+          0.10123431475433253,
+          0.10349353128641053
+        ],
+        "mean_brier": 0.10225381927669518,
+        "params": {
+          "model__max_depth": 6,
+          "model__min_samples_leaf": 20
+        }
+      },
+      {
+        "fold_scores": [
+          0.09522345898208015,
+          0.09626241920698315,
+          0.09856481988886852
+        ],
+        "mean_brier": 0.09668356602597727,
+        "params": {
+          "model__max_depth": 6,
+          "model__min_samples_leaf": 5
+        }
+      },
+      {
+        "fold_scores": [
+          0.09484397614980167,
+          0.09543854347881231,
+          0.09711857559915449
+        ],
+        "mean_brier": 0.09580036507592282,
+        "params": {
+          "model__max_depth": null,
+          "model__min_samples_leaf": 20
+        }
+      },
+      {
+        "fold_scores": [
+          0.07902880155424076,
+          0.08046652544583995,
+          0.08183798957406149
+        ],
+        "mean_brier": 0.0804444388580474,
+        "params": {
+          "model__max_depth": null,
+          "model__min_samples_leaf": 5
+        }
+      }
+    ],
+    "fit_machine": {
+      "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "logical_cpus": 4,
+      "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+      "python": "3.13.18",
+      "ram_gib": 31.35,
+      "site": "kaggle",
+      "threads": 1
+    },
+    "settings": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 5
+    },
+    "training_s": 1.3365254870000172,
+    "tuning_s": 9.611269794000009
+  },
+  "RF-B": {
+    "calibration_s": 0.1625591639999584,
+    "cv": [
+      {
+        "fold_scores": [
+          0.09188971587633835,
+          0.09400235313778339,
+          0.09304557074646112
+        ],
+        "mean_brier": 0.09297921325352763,
+        "params": {
+          "model__max_depth": 6,
+          "model__min_samples_leaf": 20
+        }
+      },
+      {
+        "fold_scores": [
+          0.08638015152334273,
+          0.08869836568192244,
+          0.088454412115941
+        ],
+        "mean_brier": 0.0878443097737354,
+        "params": {
+          "model__max_depth": 6,
+          "model__min_samples_leaf": 5
+        }
+      },
+      {
+        "fold_scores": [
+          0.0895065287180818,
+          0.09125041800225801,
+          0.0911508753773806
+        ],
+        "mean_brier": 0.09063594069924014,
+        "params": {
+          "model__max_depth": null,
+          "model__min_samples_leaf": 20
+        }
+      },
+      {
+        "fold_scores": [
+          0.07747560211663976,
+          0.08067374323706486,
+          0.07997202380603058
+        ],
+        "mean_brier": 0.07937378971991173,
+        "params": {
+          "model__max_depth": null,
+          "model__min_samples_leaf": 5
+        }
+      }
+    ],
+    "fit_machine": {
+      "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "logical_cpus": 4,
+      "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+      "python": "3.13.18",
+      "ram_gib": 31.35,
+      "site": "kaggle",
+      "threads": 1
+    },
+    "settings": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 5
+    },
+    "training_s": 1.223500655999942,
+    "tuning_s": 9.031899486999919
+  }
+}

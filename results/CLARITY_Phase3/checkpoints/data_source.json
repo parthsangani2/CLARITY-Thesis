@@ -1,0 +1,11 @@
+{
+  "license": "CC0",
+  "md5": "4bf8f0e280258bfcb084b7a0806bb87c",
+  "metadata_url": "https://www.openml.org/api/v1/json/data/43337",
+  "method": "OpenML download",
+  "openml_id": 43337,
+  "retrieved_utc": "2026-12-09T20:24:23.381019+00:00",
+  "sha256": "760f6a54019189ed83e8909b4ccf008736b700ff2925589d8475eca4c6965e58",
+  "url": "https://www.openml.org/data/v1/download/22102162/HMEQ_Data.arff",
+  "version": 2
+}

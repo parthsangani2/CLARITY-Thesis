@@ -1,0 +1,14 @@
+variable,definition,dtype,source_missing
+LOAN,Requested loan amount,int64,0
+MORTDUE,Existing mortgage balance,float64,518
+VALUE,Property value,float64,112
+REASON,Loan purpose,object,252
+JOB,Employment category,object,279
+YOJ,Years at present job,float64,515
+DEROG,Major derogatory reports,float64,708
+DELINQ,Delinquent credit lines,float64,580
+CLAGE,Age of oldest credit line,float64,308
+NINQ,Recent credit inquiries,float64,510
+CLNO,Credit lines,float64,222
+DEBTINC,Debt-to-income ratio,float64,1267
+BAD,"1 = default or serious delinquency, 0 = other",int64,0

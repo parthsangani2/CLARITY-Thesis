@@ -1,0 +1,51 @@
+{
+  "benchmark_machine": {
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "logical_cpus": 4,
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "ram_gib": 31.35,
+    "site": "kaggle",
+    "threads": 1
+  },
+  "bootstrap_resamples": 1000,
+  "checked_utc": "2026-12-09T20:28:01.142875+00:00",
+  "checkpoints": {
+    "computed": 120,
+    "invalidated": 0,
+    "loaded": 0
+  },
+  "dataset_sha256": "760f6a54019189ed83e8909b4ccf008736b700ff2925589d8475eca4c6965e58",
+  "execution_id": "20261209t202423z-23b3cd90",
+  "figure_pdfs": 14,
+  "independent_checks": {
+    "deterministic_configurations": 1280,
+    "metric_combinations": 440,
+    "random_configurations": 320,
+    "timing_variants": 8
+  },
+  "primary_pilot": {
+    "elapsed_seconds": 26.369309137000016,
+    "execution_id": "20261209t202423z-23b3cd90",
+    "machine": {
+      "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "logical_cpus": 4,
+      "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+      "python": "3.13.18",
+      "ram_gib": 31.35,
+      "site": "kaggle",
+      "threads": 1
+    },
+    "peak_rss_mib": 281.65625
+  },
+  "run_id": "thesis-20261209t202423z-23b3cd90",
+  "source_sha256": "40c576b51e3882fc815a36b44209536156e1e0fe214e5410c5424d17673a56a3",
+  "split_seeds": [
+    42,
+    7,
+    21,
+    84,
+    123
+  ],
+  "thesis_csvs": 14
+}

@@ -1,0 +1,66 @@
+{
+  "config": {
+    "bootstrap": 1000,
+    "bootstrap_batch": 25,
+    "budgets": [
+      5,
+      10,
+      15,
+      20
+    ],
+    "data_sha256": "760f6a54019189ed83e8909b4ccf008736b700ff2925589d8475eca4c6965e58",
+    "epsilon": 1e-15,
+    "grid": {
+      "LR": {
+        "model__C": [
+          0.1,
+          1,
+          10
+        ]
+      },
+      "RF": {
+        "model__max_depth": [
+          6,
+          null
+        ],
+        "model__min_samples_leaf": [
+          20,
+          5
+        ]
+      }
+    },
+    "implementation": "clarity-thesis-repro-v2",
+    "levels": [
+      10,
+      20,
+      30
+    ],
+    "package_versions": {
+      "ipython": "7.34.0",
+      "joblib": "1.6.0",
+      "matplotlib": "3.10.0",
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.16.3",
+      "threadpoolctl": "3.7.0"
+    },
+    "python": "3.13.18",
+    "random_reps": 100,
+    "seeds": [
+      42,
+      7,
+      21,
+      84,
+      123
+    ],
+    "source_sha256": "40c576b51e3882fc815a36b44209536156e1e0fe214e5410c5424d17673a56a3",
+    "threads": 1,
+    "thresholds": [
+      0.5,
+      0.3
+    ],
+    "verified_duplicates": []
+  },
+  "run_id": "thesis-20261209t202423z-23b3cd90"
+}

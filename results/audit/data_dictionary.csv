@@ -1,0 +1,14 @@
+variable,type,missing,meaning
+LOAN,numeric,0,Loan amount
+MORTDUE,numeric,518,Existing mortgage amount
+VALUE,numeric,112,Property value
+REASON,categorical,252,Loan purpose
+JOB,categorical,279,Employment category
+YOJ,numeric,515,Years at job
+DEROG,numeric,708,Major derogatory reports
+DELINQ,numeric,580,Delinquent credit lines
+CLAGE,numeric,308,Age of oldest credit line
+NINQ,numeric,510,Recent credit inquiries
+CLNO,numeric,222,Number of credit lines
+DEBTINC,numeric,1267,Debt-to-income ratio
+BAD,numeric,0,"Default or serious delinquency (1), other (0)"

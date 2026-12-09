@@ -1,0 +1,16 @@
+# Provisional metadata. Add confirmed release version, date, URL and DOI after archiving.
+cff-version: 1.2.0
+message: "Please cite this research software and the original HMEQ dataset when using this work."
+title: "CLARITY: Uncertainty Calibrated Credit Risk Scoring with Missing Data Robustness and Human Review Prioritization"
+type: software
+authors:
+  - family-names: Sangani
+    given-names: Parth
+    affiliation: University of Europe for Applied Sciences
+abstract: "Research notebook for evaluating credit risk models, missingness indicators, sigmoid calibration, robustness and simulated review queues on HMEQ."
+keywords:
+  - credit risk
+  - missing data
+  - probability calibration
+  - selective prediction
+  - reproducibility

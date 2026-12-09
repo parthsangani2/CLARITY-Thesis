@@ -1,0 +1,6 @@
+{
+  "phase": "4 iteration 2 (release candidate)",
+  "core": "original proposal; primary seed 42 retained",
+  "exploratory": "missingness-only baseline, feature associations and review under shifted inputs added after observing Phase 3",
+  "limitations": "no independent dataset, no feature availability timestamps, no actual human review; no journal acceptance claimed"
+}

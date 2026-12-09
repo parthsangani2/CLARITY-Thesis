@@ -1,0 +1,23 @@
+# Local data and generated experiment artifacts
+/data/
+/CLARITY_results/
+/CLARITY_results.zip
+/CLARITY_checkpoints/
+/clarity-reproduced.ipynb
+/PRIVATE_EVIDENCE_DO_NOT_UPLOAD/
+*.arff
+*.pkl
+*.pickle
+*.joblib
+*.zip
+# Python and Jupyter local state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.env.*
+.DS_Store
+Thumbs.db

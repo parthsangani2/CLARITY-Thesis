@@ -1,0 +1,7 @@
+# Additional execution tools; versions were not recorded by the original run.
+# Install alongside the recorded numerical dependencies.
+-r requirements.txt
+ipython
+ipykernel
+jupyterlab
+nbconvert

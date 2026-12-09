@@ -1,7 +1,0 @@
-{
-  "revision": "phase4-iteration2",
-  "fingerprint": "c4d0502e31db0b6a30e31920c113cc15c6ea1cf50de1ddb6bae876b3aa494520",
-  "checkpoint_identity": "8d64b4810dd3eb52f7a7e48b77786927476e5100d81d7484aeab5b1c3478e2e3",
-  "resume_enabled": true,
-  "checkpoint_scope": "completed model/stress seed; later analysis recomputed"
-}
